@@ -4,7 +4,7 @@ _Last updated: 1 December 2026_
 
 Hosted at https://shahnwz-commits.github.io/toolbox-calculator-privacy/ (GitHub repo shahnwz-commits/toolbox-calculator-privacy, file `index.html`).
 
-Toolbox Calculator ("the app") is published by Toolbox.
+Toolbox Calculator ("the app") is published by URBAN AppWorks.
 
 ## What the app collects
 

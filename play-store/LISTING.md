@@ -13,7 +13,7 @@ Everything to paste into Play Console. Limits are Google Play's.
 | Free or paid | Free |
 | Category | Tools |
 | Tags (pick up to 5) | Calculator, Scientific calculator, Math, Productivity tools |
-| Developer name | Toolbox |
+| Developer name | URBAN AppWorks |
 | Contact email | admin@urban.limited (shown publicly on the listing) |
 | Website | *optional* |
 | Privacy policy URL | https://shahnwz-commits.github.io/toolbox-calculator-privacy/ (GitHub Pages, repo shahnwz-commits/toolbox-calculator-privacy) |
