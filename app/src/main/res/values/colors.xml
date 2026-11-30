@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Toolbox design system -->
+    <color name="toolbox_yellow">#F3EC19</color>
+    <color name="toolbox_ink">#040707</color>
+    <color name="toolbox_page">#F6F6F3</color>
+</resources>

@@ -1,0 +1,18 @@
+<!-- The app-icon mark (same geometry as res/drawable/ic_launcher_foreground.xml), 108-unit canvas. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108">
+  <g fill="#040707">
+    <path d="M38.5,33.5h8a5,5 0 0 1 5,5v8a5,5 0 0 1 -5,5h-8a5,5 0 0 1 -5,-5v-8a5,5 0 0 1 5,-5z"/>
+    <path d="M63.5,33.5h8a5,5 0 0 1 5,5v8a5,5 0 0 1 -5,5h-8a5,5 0 0 1 -5,-5v-8a5,5 0 0 1 5,-5z"/>
+    <path d="M38.5,58.5h8a5,5 0 0 1 5,5v8a5,5 0 0 1 -5,5h-8a5,5 0 0 1 -5,-5v-8a5,5 0 0 1 5,-5z"/>
+    <path d="M63.5,58.5h8a5,5 0 0 1 5,5v8a5,5 0 0 1 -5,5h-8a5,5 0 0 1 -5,-5v-8a5,5 0 0 1 5,-5z"/>
+  </g>
+  <g fill="#FFFFFF" stroke="#040707" stroke-width="2">
+    <path d="M36.5,31.5h8a5,5 0 0 1 5,5v8a5,5 0 0 1 -5,5h-8a5,5 0 0 1 -5,-5v-8a5,5 0 0 1 5,-5z"/>
+    <path d="M61.5,31.5h8a5,5 0 0 1 5,5v8a5,5 0 0 1 -5,5h-8a5,5 0 0 1 -5,-5v-8a5,5 0 0 1 5,-5z"/>
+    <path d="M36.5,56.5h8a5,5 0 0 1 5,5v8a5,5 0 0 1 -5,5h-8a5,5 0 0 1 -5,-5v-8a5,5 0 0 1 5,-5z"/>
+  </g>
+  <path fill="#040707" d="M61.5,56.5h8a5,5 0 0 1 5,5v8a5,5 0 0 1 -5,5h-8a5,5 0 0 1 -5,-5v-8a5,5 0 0 1 5,-5z"/>
+  <path fill="none" stroke="#040707" stroke-width="2.8" stroke-linecap="round"
+        d="M36.5,40.5h8M40.5,36.5v8M61.5,40.5h8M37.6,62.6l5.8,5.8M43.4,62.6l-5.8,5.8"/>
+  <path fill="none" stroke="#F3EC19" stroke-width="2.8" stroke-linecap="round" d="M61.5,63h8M61.5,68h8"/>
+</svg>
